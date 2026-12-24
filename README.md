@@ -23,7 +23,7 @@
 - 🌱 Sharpening **DSA in C++**, **Low-Level Design (LLD)**, and **System Design**, while exploring **open-source & GSoC**
 - 💼 Open to full-time **Software Engineer / Full-Stack (MERN) / Node.js / React Native** roles *(Immediate Joiner)*
 - 🌐 Portfolio: **[yash-yadav-portfolio.vercel.app](https://yash-yadav-portfolio.vercel.app)**
-- 📫 Reach me: **[yashyadav200114@gmail.com](mailto:yashyadav200114@gmail.com)**
+- 📫 Reach me: **[hiiyashyadav@gmail.com](mailto:hiiyashyadav@gmail.com)**
 
 ---
 
